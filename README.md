@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 10 | 6 | 0 | 0 | 23 |
-| last60d | 2026-10-01 | 0 | 34 | 10 | 0 | 0 | 86 |
-| 90d | 2026-09-01 | 0 | 44 | 10 | 0 | 0 | 109 |
-| last180d | 2026-06-03 | 0 | 81 | 10 | 0 | 0 | 188 |
-| 360d | 2025-12-05 | 0 | 247 | 11 | 7 | 10 | 722 |
-| last720d | 2024-12-10 | 0 | 683 | 11 | 46 | 34 | 2333 |
+| 30d | 2026-11-01 | 0 | 10 | 6 | 0 | 0 | 23 |
+| last60d | 2026-10-02 | 0 | 34 | 10 | 0 | 0 | 86 |
+| 90d | 2026-09-02 | 0 | 43 | 10 | 0 | 0 | 109 |
+| last180d | 2026-06-04 | 0 | 80 | 10 | 0 | 0 | 188 |
+| 360d | 2025-12-06 | 0 | 245 | 11 | 7 | 10 | 722 |
+| last720d | 2024-12-11 | 0 | 682 | 11 | 46 | 34 | 2323 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:44:56Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:54:11Z._
