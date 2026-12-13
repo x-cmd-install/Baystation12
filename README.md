@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 19232 · **Open PRs**: 6 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65866
+- **Releases**: 6 · **Merged PRs**: 19232 · **Open PRs**: 7 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65866
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 9 | 1 | 0 | 0 | 40 |
-| last60d | 2026-10-13 | 0 | 39 | 3 | 0 | 0 | 109 |
-| 90d | 2026-09-13 | 0 | 49 | 5 | 0 | 0 | 137 |
-| last180d | 2026-06-15 | 0 | 82 | 5 | 0 | 0 | 206 |
-| 360d | 2025-12-17 | 0 | 228 | 6 | 7 | 7 | 690 |
-| last720d | 2024-12-22 | 0 | 667 | 6 | 45 | 34 | 2275 |
+| 30d | 2026-11-13 | 0 | 8 | 2 | 0 | 0 | 31 |
+| last60d | 2026-10-14 | 0 | 37 | 4 | 0 | 0 | 75 |
+| 90d | 2026-09-14 | 0 | 48 | 6 | 0 | 0 | 128 |
+| last180d | 2026-06-16 | 0 | 81 | 6 | 0 | 0 | 200 |
+| 360d | 2025-12-18 | 0 | 223 | 7 | 7 | 7 | 587 |
+| last720d | 2024-12-23 | 0 | 667 | 7 | 45 | 34 | 2267 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:03:55Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:13:11Z._
