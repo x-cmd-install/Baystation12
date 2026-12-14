@@ -14,15 +14,15 @@ x install Baystation12
 
 ## Code insight
 
-Total: **452,151** lines of code across **3923** files in the top 5 languages.
+Total: **452,159** lines of code across **3923** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| DreamMaker | 433,634 | 26,767 | 84,574 | 3859 |
+| DreamMaker | 433,637 | 26,767 | 84,575 | 3859 |
 | JavaScript | 11,054 | 2,106 | 2,396 | 24 |
 | Css | 2,519 | 134 | 374 | 17 |
 | Java | 1,450 | 39 | 229 | 11 |
-| Html | 1,414 | 20 | 48 | 12 |
+| Html | 1,419 | 20 | 49 | 12 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.1` (2017-06-30)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
-- **Stars**: 423 · **Forks**: 1,688 · **Open issues**: 13,223 · **Contributors**: 527
+- **Stars**: 423 · **Forks**: 1,688 · **Open issues**: 13,223 · **Contributors**: 528
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 19232 · **Open PRs**: 7 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65866
+- **Releases**: 6 · **Merged PRs**: 19233 · **Open PRs**: 8 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65869
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 8 | 2 | 0 | 0 | 31 |
-| last60d | 2026-10-14 | 0 | 37 | 4 | 0 | 0 | 75 |
-| 90d | 2026-09-14 | 0 | 48 | 6 | 0 | 0 | 128 |
-| last180d | 2026-06-16 | 0 | 81 | 6 | 0 | 0 | 200 |
-| 360d | 2025-12-18 | 0 | 223 | 7 | 7 | 7 | 587 |
-| last720d | 2024-12-23 | 0 | 667 | 7 | 45 | 34 | 2267 |
+| 30d | 2026-11-14 | 0 | 9 | 3 | 0 | 0 | 34 |
+| last60d | 2026-10-15 | 0 | 37 | 5 | 0 | 0 | 78 |
+| 90d | 2026-09-15 | 0 | 48 | 7 | 0 | 0 | 131 |
+| last180d | 2026-06-17 | 0 | 82 | 7 | 0 | 0 | 203 |
+| 360d | 2025-12-19 | 0 | 218 | 8 | 7 | 7 | 590 |
+| last720d | 2024-12-24 | 0 | 668 | 8 | 45 | 34 | 2260 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:13:11Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:42:23Z._
