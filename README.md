@@ -14,7 +14,7 @@ x install Baystation12
 
 ## Code insight
 
-Total: **452,159** lines of code across **3923** files in the top 5 languages.
+Total: **452,118** lines of code across **3923** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **452,159** lines of code across **3923** files in the top 5 languages.
 | JavaScript | 11,054 | 2,106 | 2,396 | 24 |
 | Css | 2,519 | 134 | 374 | 17 |
 | Java | 1,450 | 39 | 229 | 11 |
-| Html | 1,419 | 20 | 49 | 12 |
+| Html | 1,378 | 20 | 55 | 12 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.1` (2017-06-30)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 19233 · **Open PRs**: 16 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65869
+- **Releases**: 6 · **Merged PRs**: 19235 · **Open PRs**: 15 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65874
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 7 | 10 | 0 | 0 | 22 |
-| last60d | 2026-10-21 | 0 | 24 | 13 | 0 | 0 | 69 |
-| 90d | 2026-09-21 | 0 | 46 | 15 | 0 | 0 | 127 |
-| last180d | 2026-06-23 | 0 | 78 | 15 | 0 | 0 | 183 |
-| 360d | 2025-12-25 | 0 | 196 | 16 | 7 | 6 | 543 |
-| last720d | 2024-12-30 | 0 | 660 | 16 | 44 | 34 | 2238 |
+| 30d | 2026-11-21 | 0 | 9 | 9 | 0 | 0 | 27 |
+| last60d | 2026-10-22 | 0 | 26 | 11 | 0 | 0 | 74 |
+| 90d | 2026-09-22 | 0 | 48 | 14 | 0 | 0 | 132 |
+| last180d | 2026-06-24 | 0 | 79 | 14 | 0 | 0 | 188 |
+| 360d | 2025-12-26 | 0 | 197 | 15 | 7 | 6 | 548 |
+| last720d | 2024-12-31 | 0 | 659 | 15 | 44 | 34 | 2237 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:19:36Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:55:55Z._
