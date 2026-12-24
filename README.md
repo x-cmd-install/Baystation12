@@ -41,18 +41,18 @@ Total: **452,495** lines of code across **3924** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 19245 · **Open PRs**: 5 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65904
+- **Releases**: 6 · **Merged PRs**: 19245 · **Open PRs**: 8 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65904
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 18 | 1 | 0 | 0 | 57 |
-| last60d | 2026-10-24 | 0 | 34 | 2 | 0 | 0 | 104 |
-| 90d | 2026-09-24 | 0 | 58 | 4 | 0 | 0 | 162 |
-| last180d | 2026-06-26 | 0 | 87 | 4 | 0 | 0 | 218 |
-| 360d | 2025-12-28 | 0 | 203 | 5 | 7 | 5 | 578 |
-| last720d | 2025-01-02 | 0 | 666 | 5 | 44 | 34 | 2243 |
+| 30d | 2026-11-24 | 0 | 18 | 4 | 0 | 0 | 57 |
+| last60d | 2026-10-25 | 0 | 34 | 5 | 0 | 0 | 104 |
+| 90d | 2026-09-25 | 0 | 58 | 7 | 0 | 0 | 162 |
+| last180d | 2026-06-27 | 0 | 85 | 7 | 0 | 0 | 218 |
+| 360d | 2025-12-29 | 0 | 200 | 8 | 7 | 5 | 578 |
+| last720d | 2025-01-03 | 0 | 664 | 8 | 44 | 34 | 2241 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:18:52Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:24:43Z._
