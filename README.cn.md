@@ -24,16 +24,6 @@ x install Baystation12
 | Java | 1,450 | 39 | 229 | 11 |
 | Html | 1,393 | 20 | 56 | 12 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.5 / 10**
-
-评分最低的几项:
-
-- **Security-Policy** (4/10) — security policy file detected
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/Baystation12/Baystation12>
@@ -47,7 +37,7 @@ x install Baystation12
 
 ## 流行度
 
-- **Star**: 423 · **Fork**: 1,688 · **开放 issue**: 13,223 · **贡献者**: 529
+- **Star**: 423 · **Fork**: 1,687 · **开放 issue**: 13,223 · **贡献者**: 529
 
 ## 累计统计
 
@@ -57,12 +47,12 @@ x install Baystation12
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 17 | 4 | 0 | 0 | 57 |
-| last60d | 2026-10-26 | 0 | 31 | 5 | 0 | 0 | 104 |
-| 90d | 2026-09-26 | 0 | 58 | 7 | 0 | 0 | 162 |
-| last180d | 2026-06-28 | 0 | 85 | 7 | 0 | 0 | 218 |
-| 360d | 2025-12-30 | 0 | 199 | 8 | 7 | 5 | 578 |
-| last720d | 2025-01-04 | 0 | 664 | 8 | 43 | 34 | 2237 |
+| 30d | 2026-11-26 | 0 | 17 | 4 | 0 | 0 | 57 |
+| last60d | 2026-10-27 | 0 | 31 | 5 | 0 | 0 | 104 |
+| 90d | 2026-09-27 | 0 | 58 | 7 | 0 | 0 | 162 |
+| last180d | 2026-06-29 | 0 | 84 | 7 | 0 | 0 | 218 |
+| 360d | 2025-12-31 | 0 | 198 | 8 | 7 | 5 | 578 |
+| last720d | 2025-01-05 | 0 | 664 | 8 | 43 | 34 | 2236 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ Baystation12 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:29:06Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:14:28Z._

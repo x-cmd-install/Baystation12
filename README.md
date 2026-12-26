@@ -24,16 +24,6 @@ Total: **452,495** lines of code across **3924** files in the top 5 languages.
 | Java | 1,450 | 39 | 229 | 11 |
 | Html | 1,393 | 20 | 56 | 12 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.5 / 10**
-
-Lowest-scoring checks:
-
-- **Security-Policy** (4/10) — security policy file detected
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/Baystation12/Baystation12>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 423 · **Forks**: 1,688 · **Open issues**: 13,223 · **Contributors**: 529
+- **Stars**: 423 · **Forks**: 1,687 · **Open issues**: 13,223 · **Contributors**: 529
 
 ## Totals (cumulative)
 
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 17 | 4 | 0 | 0 | 57 |
-| last60d | 2026-10-26 | 0 | 31 | 5 | 0 | 0 | 104 |
-| 90d | 2026-09-26 | 0 | 58 | 7 | 0 | 0 | 162 |
-| last180d | 2026-06-28 | 0 | 85 | 7 | 0 | 0 | 218 |
-| 360d | 2025-12-30 | 0 | 199 | 8 | 7 | 5 | 578 |
-| last720d | 2025-01-04 | 0 | 664 | 8 | 43 | 34 | 2237 |
+| 30d | 2026-11-26 | 0 | 17 | 4 | 0 | 0 | 57 |
+| last60d | 2026-10-27 | 0 | 31 | 5 | 0 | 0 | 104 |
+| 90d | 2026-09-27 | 0 | 58 | 7 | 0 | 0 | 162 |
+| last180d | 2026-06-29 | 0 | 84 | 7 | 0 | 0 | 218 |
+| 360d | 2025-12-31 | 0 | 198 | 8 | 7 | 5 | 578 |
+| last720d | 2025-01-05 | 0 | 664 | 8 | 43 | 34 | 2236 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:29:04Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:14:27Z._
