@@ -26,13 +26,13 @@ Total: **452,495** lines of code across **3924** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **5.4 / 10**
 
 Lowest-scoring checks:
 
-- **Security-Policy** (4/10) — security policy file detected
+- **Code-Review** (4/10) — Found 10/23 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Security-Policy** (4/10) — security policy file detected
 
 ## Source
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.1` (2017-06-30)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-27
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 19245 · **Open PRs**: 8 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65904
+- **Releases**: 6 · **Merged PRs**: 19246 · **Open PRs**: 9 · **Closed issues**: 13118 · **Open issues**: 105 · **Commits**: 65906
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 15 | 4 | 0 | 0 | 49 |
-| last60d | 2026-10-28 | 0 | 31 | 5 | 0 | 0 | 92 |
-| 90d | 2026-09-28 | 0 | 57 | 7 | 0 | 0 | 156 |
-| last180d | 2026-06-30 | 0 | 84 | 7 | 0 | 0 | 215 |
-| 360d | 2026-01-01 | 0 | 197 | 8 | 7 | 5 | 532 |
-| last720d | 2025-01-06 | 0 | 656 | 8 | 43 | 34 | 2236 |
+| 30d | 2026-11-28 | 0 | 16 | 5 | 0 | 0 | 51 |
+| last60d | 2026-10-29 | 0 | 32 | 6 | 0 | 0 | 94 |
+| 90d | 2026-09-29 | 0 | 58 | 8 | 0 | 0 | 158 |
+| last180d | 2026-07-01 | 0 | 85 | 8 | 0 | 0 | 217 |
+| 360d | 2026-01-02 | 0 | 194 | 9 | 7 | 5 | 534 |
+| last720d | 2025-01-07 | 0 | 651 | 9 | 43 | 34 | 2195 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:02:16Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:58:08Z._
