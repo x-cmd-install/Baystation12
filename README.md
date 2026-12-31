@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 423 · **Forks**: 1,688 · **Open issues**: 13,223 · **Contributors**: 529
+- **Stars**: 423 · **Forks**: 1,689 · **Open issues**: 13,223 · **Contributors**: 529
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 19 | 2 | 0 | 0 | 60 |
-| last60d | 2026-10-31 | 0 | 34 | 3 | 0 | 0 | 103 |
-| 90d | 2026-10-01 | 0 | 59 | 5 | 0 | 0 | 167 |
-| last180d | 2026-07-03 | 0 | 87 | 5 | 0 | 0 | 226 |
-| 360d | 2026-01-04 | 0 | 193 | 6 | 8 | 4 | 543 |
-| last720d | 2025-01-09 | 0 | 646 | 6 | 44 | 33 | 2183 |
+| 30d | 2026-12-01 | 0 | 19 | 2 | 0 | 0 | 60 |
+| last60d | 2026-11-01 | 0 | 34 | 3 | 0 | 0 | 103 |
+| 90d | 2026-10-02 | 0 | 59 | 5 | 0 | 0 | 167 |
+| last180d | 2026-07-04 | 0 | 87 | 5 | 0 | 0 | 226 |
+| 360d | 2026-01-05 | 0 | 193 | 6 | 8 | 4 | 543 |
+| last720d | 2025-01-10 | 0 | 641 | 6 | 44 | 33 | 2176 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for Baystation12 lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:51:12Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:52:09Z._
